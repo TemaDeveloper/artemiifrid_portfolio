@@ -9,19 +9,39 @@ function initProjects() {
 
   if (!projectsContainer) return;
 
-  const placeholderImage =
-    "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAASwAAAEsCAMAAABOo35HAAAAwFBMVEUAAABKh8FGgsJKh8FKh8FKh8FKh8FKh8FKh8FKh8FKh8FKh8FKh8FKh8FKh8FKh8FKh8FKh8FKh8FKh8FKh8FKh8FKh8FKh8FKh8FKh8FKh8FKh8FKh8FKh8FKh8FKh8FKh8FKh8FKh8FKh8FKh8FKh8FKh8FKh8FKh8FKh8FKh8FKh8FKh8FKh8FKh8FKh8FKh8FKh8FKh8FKh8FKh8FKh8FKh8F5rwCEAAAAP3RSTlMAAQMFBgcICgwOEBETFRcaHB4gIiQoMDI0Njg6PD5AQkRITlBSVFpcXmJmcHJ0d3p8f4KIjpSaoqqwvMTM2OTgjoBNAAAEFUlEQVR42uzXQWrCQBjG8W9COk1a2sVsCiIuuuqmq4qubL3/qcqQTQsiFMxMmIH3/xtIePhgHiYCAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAICJWVp6sWBq7pdqdW9QT7dXqssbs5p5plY5aNSdg9rmaMas5qVanTOoH6pLZVZzV6lVPdS62bwys1lYdFq1fnx59R6ddvfGzOZWYVjjW1iGZnbbKn0YR/+XiKrVvKrTD4WY+kq9zE3Hrw/jyV/3VPOmu0QitTvrblV3Qy1lt8+6ezaLOpz0d6tJoEiUaX79G6ljqmdXC72anJFaJnpWZaRW8/+5Xf8geha1P99/JHpqD8OPf/31ZNKz+bD/iOh5oGdET+Njt/9I9PTUFwzreJf/Rj2n9XXA1S6rnrOCfttF9JyqQP+LiJ5nPdOIni966kT0vOuZlfXUZzXbi+ipLurZWdFNLaJnzNcw5Gu4vqr51FuhZ9TTczqRnopHz46enkdPT8+jp+fR0/PoCcCg02q2SktpUG0qnkfv2zNe70j/5XT4u56tXY+ed0XPl6X/t+eZnglLacdTpN12PD2vGz20HU+RH5i246mmPbc9V9ZT2/P07LXtebqMoO15imzA2/HU8bXteXoO2vF0vZTanqfnsW3P0/UZats7yTOdK+vpefS8K3rGtUmfnNKTpkee9/3oPfqmMT2dflNKg55uny6lKT2bHnN6Mt95Ok9S+dLzXHp6Hj09j56eR0/Po+c5PY+ez+n5nJ5nFPSM6Rnpuarn+UDPBz3P6HlGz+f0fE7PM3o+p+dzes7pOafnczqaTE/PuDyfJ6vdcpee1iOi5zd6fqPnYsz3cDFu6bkY0xOAUau+qlttbhtvVnclUFqu7+qW20bdltvcIlCaFe0tN23VrV0kJQUK1Wrz8nG9TZt1lbRMoFxu9frSaWt8UMppkoDQMi0+OvXjZp0WaVo3TaA8mc2TenOXxI+70zpdxcvVLF7Mk3SWJxAoLmdpnqf1y/Jj+zGqj+Wo3tyvdm+SawAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACAaXkDlCoqJ8x0pAMAAAAASUVORK5CYII=";
-
   const projects = [
+    {
+      id: 11,
+      title: "Landfield",
+      description:
+        "A language-learning platform connecting tutor scheduling, live lessons, learning tasks, and homework. Built tutor-reviewed AI lesson summaries and task workflows with evidence-based progress, privacy controls, and localization across 43 languages.",
+      image: "",
+      category: "web",
+      technologies: ["React", "TypeScript", "Express", "Prisma", "PostgreSQL", "AI"],
+      liveLink: "https://landfield.eu/",
+      sourceLink: "",
+    },
+    {
+      id: 12,
+      title: "Personal Planner",
+      description:
+        "An open-source planning app built with Next.js, React, TypeScript, and MongoDB across 13 tracking areas. Includes OAuth, multi-provider AI onboarding, and semantic template search with OpenAI embeddings and MongoDB Atlas Vector Search.",
+      image: "",
+      category: "web",
+      technologies: ["Next.js", "React", "TypeScript", "MongoDB", "OAuth", "Vector Search"],
+      liveLink: "",
+      sourceLink: "https://github.com/TemaDeveloper/personal_planner",
+    },
     {
       id: 1,
       title: "Reflectif",
       description:
-        "A Gen AI application featuring a custom \"Backboard\" RAG system for storing long-term conversational memory and enabling context-aware responses. Includes data pipelines linking user memory to inference, Gemini API integration for automated onboarding, and a chat system between users and AI for continuous, personalized interaction.",
+        "An AI application for understanding the emotional tone of conversations. Built AssemblyAI speaker diarization, a Backboard layer for long-term chat memory, and Gemini-powered onboarding that connects user context to personalized feedback.",
       image: "assets/reflectif.png",
       category: "backend",
       technologies: [
         "RAG",
+        "AssemblyAI",
         "Gemini API",
         "LLM",
         "Python",
@@ -35,7 +55,7 @@ function initProjects() {
       id: 2,
       title: "AI Financial Company",
       description:
-        "Developed backend and frontend features for a Toronto-based financial company that helps clients apply for loans and manage investments. Built and deployed services in a containerized CI/CD pipeline, implemented JUnit and Mockito test suites reducing post-release defects by 30%, and collaborated in an Agile team of 13 developers.",
+        "Developed backend and frontend features for Azure-hosted financial services using Spring Boot, JavaScript, and Docker. Built containerized CI/CD workflows and JUnit/Mockito tests to improve release consistency.",
       image: "assets/ai-financial-logo.jpg",
       category: "web",
       technologies: [
@@ -260,7 +280,9 @@ function renderProjects(projects, container) {
                 <span class="project-file-name">${fileName}/</span>
             </div>
             <div class="project-image">
-                <img src="${project.image}" alt="${project.title}">
+                ${project.image
+                  ? `<img src="${project.image}" alt="${project.title}">`
+                  : `<div class="project-image-label" role="img" aria-label="${project.title}">${project.title}</div>`}
                 ${linksHTML}
             </div>
             <div class="project-info">

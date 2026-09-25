@@ -48,12 +48,9 @@ function initTypingAnimation() {
     if (!roleElement) return;
 
     const titles = [
+        'Software Engineer',
         'Full-Stack Developer',
         'Backend Engineer',
-        'LLM Trainer',
-        'Mobile App Developer',
-        'AI/ML Enthusiast',
-        'Software Developer',
     ];
 
     let currentTitleIndex = -1;
