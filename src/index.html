@@ -1,294 +1,186 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Artemii Fridriksen is a Toronto software engineer building full-stack products, backend systems, and AI-powered applications.">
-    <title>Artemii Fridriksen - Portfolio</title>
-    <link rel="icon" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAGXRFWHRTb2Z0d2FyZQBBZG9iZSBJbWFnZVJlYWR5ccllPAAAAyJpVFh0WE1MOmNvbS5hZG9iZS54bXAAAAAAADw/eHBhY2tldCBiZWdpbj0i77u/IiBpZD0iVzVNME1wQ2VoaUh6cmVTek5UY3prYzlkIj8+IDx4OnhtcG1ldGEgeG1sbnM6eD0iYWRvYmU6bnM6bWV0YS8iIHg6eG1wdGs9IkFkb2JlIFhNUCBDb3JlIDUuNi1jMTQ1IDc5LjE2MzQ5OSwgMjAxOC8wOC8xMy0xNjo0MDoyMiAgICAgICAgIj4gPHJkZjpSREYgeG1sbnM6cmRmPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5LzAyLzIyLXJkZi1zeW50YXgtbnMjIj4gPHJkZjpEZXNjcmlwdGlvbiByZGY6YWJvdXQ9IiIgeG1sbnM6eG1wPSJodHRwOi8vbnMuYWRvYmUuY29tL3hhcC8xLjAvIiB4bWxuczp4bXBNTT0iaHR0cDovL25zLmFkb2JlLmNvbS94YXAvMS4wL21tLyIgeG1sbnM6c3RSZWY9Imh0dHA6Ly9ucy5hZG9iZS5jb20veGFwLzEuMC9zVHlwZS9SZXNvdXJjZVJlZiMiIHhtcDpDcmVhdG9yVG9vbD0iQWRvYmUgUGhvdG9zaG9wIENDIDIwMTkgKFdpbmRvd3MpIiB4bXBNTTpJbnN0YW5jZUlEPSJ4bXAuaWlkOjM1RUY4RjdGQkQzMjExRUQ5NjMwOTBCQTJCMEQ2MDk0IiB4bXBNTTpEb2N1bWVudElEPSJ4bXAuZGlkOjM1RUY4RjgwQkQzMjExRUQ5NjMwOTQ8L3JkZjpEZXNjcmlwdGlvbj4gPC9yZGY6UkRGPjxwYWNrZXQgZW5kPSJyIj8+e8JAvgAAAMpJLhA2AAADdUlEQVR42mL8//8/AyWAiYFCwEJIwX+G+ZlQngBQA/9/A+KTIEUY4J23g/8XmqsfgLgYSHr8D+cHACV+f/ifxHAa3RWMDGUQWx6IZP7/z8DAkN0fDbLlPQMDPAzghmNTjM0QmB5kA3mgBkFodAMUgXgD1AX/0QMRZnA/kG0BxSLIhqAbgvQMHzp7A1Qhugvo4CvUkP1IsQg34P9/Rqh/sYcBrhdHLKLEIjaALRbRDcGmOBotDHpJjESshn0l5JSsQD8epRgABBgA9C86Uf0ViH8AAAAASUVORK5CYII=">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@300;400;500;700&family=Fira+Code:wght@300;400;500;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <link rel="stylesheet" href="css/styles.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Artemii Fridriksen, software engineer</title>
+<meta name="description" content="Artemii Fridriksen, software engineer in Toronto. AI features and the products around them, at Granularity and Landfield.">
+<link rel="canonical" href="https://temadeveloper.github.io/artemiifrid_portfolio/">
+<meta property="og:type" content="profile">
+<meta property="og:title" content="Artemii Fridriksen, software engineer">
+<meta property="og:description" content="Software engineer in Toronto. Jobs, projects, letters and certificates.">
+<meta property="og:url" content="https://temadeveloper.github.io/artemiifrid_portfolio/">
+<meta property="og:image" content="https://temadeveloper.github.io/artemiifrid_portfolio/assets/share.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" media="(prefers-color-scheme: light)" content="#f5f5f7">
+<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#000000">
+<link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/site.css">
+<link rel="modulepreload" href="js/main.js">
+<script>document.documentElement.classList.add('js')</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Artemii Fridriksen","jobTitle":"Software Engineer","worksFor":{"@type":"Organization","name":"Granularity"},"address":{"@type":"PostalAddress","addressLocality":"Toronto","addressCountry":"CA"},"email":"mailto:artemiifrid@gmail.com","url":"https://temadeveloper.github.io/artemiifrid_portfolio/","sameAs":["https://github.com/TemaDeveloper","https://www.linkedin.com/in/artemii-fridriksen/"]}</script>
 </head>
 <body>
-    <!-- Boot Sequence Overlay -->
-    <div class="boot-sequence" id="boot-sequence">
-        <div class="boot-content" id="boot-content"></div>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="i-file" viewBox="0 0 24 24"><path d="M6.500 4h7L18 8.500V19a1 1 0 0 1-1 1H6.500a1 1 0 0 1-1-1V5a1 1 0 0 1 1-1ZM13 4v5h5M9 13h6M9 16.300h4"/></symbol><symbol id="i-close" viewBox="0 0 24 24"><path d="m6.500 6.500 11 11M17.500 6.500l-11 11"/></symbol><symbol id="i-copy" viewBox="0 0 24 24"><rect x="8.500" y="8.500" width="11" height="11" rx="3"/><path d="M15.500 5.700A2.500 2.500 0 0 0 13 4.500H7A2.500 2.500 0 0 0 4.500 7v6a2.500 2.500 0 0 0 1.200 2.100"/></symbol><symbol id="i-tick" viewBox="0 0 24 24"><path pathLength="1" d="m5.500 12.500 4.300 4.300 8.700-9.300"/></symbol><symbol id="i-back" viewBox="0 0 24 24"><path d="m14.500 6-6 6 6 6"/></symbol><symbol id="i-next" viewBox="0 0 24 24"><path d="m9.500 6 6 6-6 6"/></symbol><symbol id="i-out" viewBox="0 0 24 24"><path d="M8 16 16.500 7.500M9.500 7.500h7v7"/></symbol><symbol id="i-load" viewBox="0 0 24 24"><path d="M12 4.500V15m-4.500-4.200L12 15.300l4.500-4.500M5 19.500h14"/></symbol><symbol id="i-speak" viewBox="0 0 24 24"><path d="M4.500 9.500v5h3L12 18V6L7.500 9.500zM15.500 9a4.200 4.200 0 0 1 0 6M18 6.500a7.800 7.800 0 0 1 0 11"/></symbol><symbol id="i-github" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></symbol><symbol id="i-linkedin" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></symbol></svg>
+<a class="skip" href="#main">Skip to the page</a>
+<p class="vh" id="say" role="status"></p>
+
+<header class="bar"><div>
+  <a class="home" href="#top" aria-label="Artemii Fridriksen, top of the page"><svg class="mark" viewBox="0 0 58 50" aria-hidden="true"><circle cx="22" cy="25" r="17"/><path d="M50 8v34"/></svg><span>Artemii</span></a>
+  <nav class="tabs" aria-label="Parts of the page"><a href="#jobs">Jobs</a><a href="#projects">Projects</a><a href="#letters">Letters</a><a href="#about">About</a></nav>
+  <a class="btn btn-main" href="Artemii_Fridriksen_Resume.pdf" data-paper="resume">Resume</a>
+</div></header>
+
+<main id="main">
+  <section class="top" id="top">
+    <div class="top-in">
+      <h1>Artemii Fridriksen</h1>
+      <p class="lede">Software engineer in Toronto. I build AI features and the products around them: retail trends at Granularity, and language lessons at Landfield.</p>
+      <div class="actions">
+        <a class="btn btn-main" href="Artemii_Fridriksen_Resume.pdf" data-paper="resume"><svg class="i" aria-hidden="true"><use href="#i-file"/></svg>Resume</a>
+        <button class="btn" type="button" data-copy="artemiifrid@gmail.com"><span class="swap"><svg class="i" aria-hidden="true"><use href="#i-copy"/></svg><svg class="i tick" aria-hidden="true"><use href="#i-tick"/></svg></span><span class="words"><span>Copy email</span><span aria-hidden="true">Copied</span></span></button>
+        <span class="socials"><a class="round" href="https://github.com/TemaDeveloper" target="_blank" rel="noopener" aria-label="GitHub" title="GitHub"><svg class="i" aria-hidden="true"><use href="#i-github"/></svg></a><a class="round" href="https://www.linkedin.com/in/artemii-fridriksen/" target="_blank" rel="noopener" aria-label="LinkedIn" title="LinkedIn"><svg class="i" aria-hidden="true"><use href="#i-linkedin"/></svg></a></span>
+      </div>
     </div>
+    <canvas data-picture="trend" data-pitch="8" aria-hidden="true"></canvas>
+  </section>
 
-    <div class="terminal-shell">
-        <header class="terminal-header">
-            <nav class="terminal-nav">
-                <div class="terminal-nav-left">
-                    <span class="terminal-user">artemii</span><span class="terminal-separator">@</span><span class="terminal-path">portfolio</span><span class="terminal-separator">:</span><span class="terminal-path">~</span><span class="terminal-prompt-char">$</span>
-                </div>
-                <ul class="terminal-nav-menu" id="nav-menu">
-                    <li><a href="#home" class="nav-cmd active">home</a></li>
-                    <li><a href="#about" class="nav-cmd">about</a></li>
-                    <li><a href="#experience" class="nav-cmd">experience</a></li>
-                    <li><a href="#projects" class="nav-cmd">projects</a></li>
-                    <li><a href="#skills" class="nav-cmd">skills</a></li>
-                    <li><a href="#contact" class="nav-cmd">contact</a></li>
-                    <li><a href="Artemii_Fridriksen_Resume.pdf" class="nav-cmd nav-cv" target="_blank" rel="noopener noreferrer"><i class="fas fa-file-alt"></i> cv</a></li>
-                </ul>
-                <div class="menu-toggle" id="mobile-menu">
-                    <span class="bar"></span>
-                    <span class="bar"></span>
-                    <span class="bar"></span>
-                </div>
-            </nav>
-        </header>
+  <div id="jobs">
+  <section class="part band">
+    <h2 class="part-line"><b>Jobs.</b> Two now, four before them.</h2>
+    <div class="card years"><ol><li class=now><a href="#granularity"><b>Granularity</b><span class="sub">Software Engineer</span><span class="months" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i class=on></i><i class=on></i><i class=on></i><i class=on></i><i class=on></i><i class=on></i><i class=on></i></span></a></li><li class=now><a href="#landfield"><b>Landfield</b><span class="sub">Senior Software Engineer</span><span class="months" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i class=on></i><i class=on></i><i class=on></i><i class=on></i><i class=on></i><i class=on></i><i class=on></i><i class=on></i><i class=on></i></span></a></li><li><a href="#wuzzals"><b>Wuzzals</b><span class="sub">Software Engineer</span><span class="months" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i class=on></i><i class=on></i><i class=on></i><i class=on></i><i class=on></i><i class=on></i><i></i><i></i></span></a></li><li><a href="#ai-financial"><b>AI Financial</b><span class="sub">Full-Stack Developer, co-op</span><span class="months" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i class=on></i><i class=on></i><i class=on></i><i class=on></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span></a></li><li><a href="#sparkeyes"><b>SparkEyes</b><span class="sub">Mobile developer</span><span class="months" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i class=on></i><i class=on></i><i class=on></i><i class=on></i><i class=on></i><i class=on></i><i class=on></i><i class=on></i><i class=on></i><i class=on></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span></a></li><li><a href="#freelance"><b>Freelance</b><span class="sub">Mobile and web</span><span class="months" aria-hidden="true"><i class=on></i><i class=on></i><i class=on></i><i class=on></i><i class=on></i><i class=on></i><i class=on></i><i class=on></i><i class=on></i><i class=on></i><i class=on></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span></a></li></ol><p class="years-foot sub" aria-hidden="true"><span style="--at:0">2024</span><span style="--at:11">2025</span><span style="--at:23">2026</span></p><p class="sub">One dot is one month.</p></div>
+  </section>
 
-        <main class="terminal-output">
-            <!-- HERO -->
-            <section id="home" class="terminal-section hero-section">
-                <div class="container">
-                    <div class="terminal-window">
-                        <div class="terminal-titlebar">
-                            <div class="terminal-dots">
-                                <span class="dot dot-red"></span>
-                                <span class="dot dot-yellow"></span>
-                                <span class="dot dot-green"></span>
-                            </div>
-                            <span class="terminal-title">./welcome.sh</span>
-                        </div>
-                        <div class="terminal-body">
-                            <div class="terminal-line">
-                                <span class="prompt">$</span>
-                                <span class="cmd-text">whoami</span>
-                            </div>
-                            <div class="hero-profile-centered">
-                                <img src="assets/author.png" alt="Artemii Fridriksen" loading="lazy">
-                            </div>
-                            <pre class="ascii-name" id="ascii-name" aria-label="Artemii Fridriksen"></pre>
-                            <div class="terminal-line">
-                                <span class="prompt">$</span>
-                                <span class="cmd-text">cat role.txt</span>
-                            </div>
-                            <div class="hero-output">
-                                <span class="typed-role" id="typed-role"></span><span class="cursor-blink"></span>
-                            </div>
-                            <div class="terminal-line">
-                                <span class="prompt">$</span>
-                                <span class="cmd-text">cat summary.txt</span>
-                            </div>
-                            <p class="hero-description">Toronto-based software engineer building full-stack products and backend systems. Currently working on literacy tools at Wuzzals and trend intelligence at Granularity, with hands-on experience in AI features and data-intensive applications.</p>
-                            <div class="hero-actions">
-                                <span class="prompt">$</span>
-                                <a href="#contact" class="cmd-link">./contact.sh</a>
-                                <span class="hero-separator">|</span>
-                                <a href="#projects" class="cmd-link">ls ~/projects</a>
-                            </div>
-                            <div class="hero-badge">
-                                <a href="https://launchigniter.com/product/persona-ai?ref=badge-persona-ai" target="_blank" rel="noopener noreferrer">
-                                    <img src="https://launchigniter.com/api/badge/persona-ai?theme=light" alt="Featured on LaunchIgniter" width="212" height="55" />
-                                </a>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </section>
+  <section class="part" id="granularity">
+    <header class="part-head">
+      <h3 class="part-line"><b>Granularity.</b> Shows retailers what shoppers are searching for, by product, place and week.</h3>
+      <p class="facts"><span class="state">Current</span><span>Software Engineer</span><span>Freelance from June 2026, permanent since November</span><span>Toronto, remote</span><a class="link out" href="https://granularity.ca" target="_blank" rel="noopener">granularity.ca<svg class="i i-s" aria-hidden="true"><use href="#i-out"/></svg></a></p>
+    </header>
+    <figure class="site">
+      <div class="stage stage-wide"><a class="window" href="https://granularity.ca/" target="_blank" rel="noopener" aria-label="Open granularity.ca"><span class="window-top"><span>granularity.ca</span><svg class="i i-s" aria-hidden="true"><use href="#i-out"/></svg></span><span class="shot"><img src="assets/sites/granularity.webp" alt="The Granularity website" width="1200" height="2900" loading="lazy"></span></a><div class="phone" aria-hidden="true"><img src="assets/sites/granularity-phone.webp" alt="" width="520" height="1125" loading="lazy"></div></div>
+      <figcaption class="quiet">I work on this site too. I moved it to Next.js 16 and React 19, and built its phone layout, the demo booking and the award on the front page.</figcaption>
+    </figure>
+    <div class="walk"><div class="walk-view card picture" aria-hidden="true"><canvas id="walk" data-pitch="8"></canvas></div><ol class="steps"><li data-step="map"><h4>Search interest on a map</h4><p>I built the maps of the US and Canada: every state and province, and more than 20,000 cities to look up. Pick a region and the map, the heat and the tables move together.</p><ul class="stack"><li>Next.js</li><li>MapLibre</li><li>Google Ads API</li><li>Redis</li></ul></li><li data-step="match"><h4>Each product finds its trends</h4><p>OpenAI embeddings compare what a product is with what people search for. I rebuilt the matching step, so every product is scored by its own meaning, and wrote the tool that fills in missing embeddings safely.</p><ul class="stack"><li>Embeddings</li><li>OpenAI</li><li>PostgreSQL</li></ul></li><li data-step="weeks"><h4>Weekly search data, by API</h4><p>Clients pull Google, TikTok, YouTube and Amazon interest for each week, as JSON or CSV. I built the weekly routes and the Amazon one, with sign-in and access by category.</p><ul class="stack"><li>AWS CDK</li><li>Lambda</li><li>API Gateway</li><li>Cognito</li></ul></li><li data-step="covers"><h4>A data job that finishes</h4><p>TikTok stopped sending video covers, and the job that publishes videos kept hitting its two-hour limit. I rewrote it to update in place and to keep its own copy of each cover.</p><ul class="stack"><li>Databricks</li><li>PySpark</li></ul></li><li data-step="pulse"><h4>A search that reports on itself</h4><p>Live searches now record how long each source took and how it ended: finished, in part, failed or timed out. A private page shows where they slow down.</p><ul class="stack"><li>Redis</li><li>TypeScript</li></ul></li><li data-step="tests"><h4>126 test files, from none</h4><p>One block is one file. I set up the first tests and the checks on every change, with browser tests for the US, Canada and the comparison page.</p><ul class="stack"><li>Vitest</li><li>Playwright</li><li>GitHub Actions</li></ul></li></ol></div>
+  </section>
 
-            <!-- ABOUT -->
-            <section id="about" class="terminal-section">
-                <div class="container">
-                    <div class="terminal-window">
-                        <div class="terminal-titlebar">
-                            <div class="terminal-dots">
-                                <span class="dot dot-red"></span>
-                                <span class="dot dot-yellow"></span>
-                                <span class="dot dot-green"></span>
-                            </div>
-                            <span class="terminal-title">cat about.md</span>
-                        </div>
-                        <div class="terminal-body">
-                            <div class="terminal-line">
-                                <span class="prompt">$</span>
-                                <span class="cmd-text">cat about.md</span>
-                            </div>
-                            <div class="terminal-output-block about-bio">
-                                <p>I'm a software engineer in Toronto. At Wuzzals, I build Python and FastAPI services for literacy activities, word-knowledge scoring, and learner analytics. At Granularity, I deliver React and Next.js dashboards, search, and regional trend data.</p>
-                                <p>My work spans PostgreSQL-backed APIs, performance improvements, authentication, testing, and AI features. I also build independent products, including Landfield, a language-learning platform, and Personal Planner, an open-source planning app.</p>
-                            </div>
-                            <div class="terminal-line" style="margin-top: 16px;">
-                                <span class="prompt">$</span>
-                                <span class="cmd-text">env | grep INFO</span>
-                            </div>
-                            <div class="terminal-output-block about-info">
-                                <div class="info-row"><span class="info-key">NAME</span>=<span class="info-val">"Artemii Fridriksen"</span></div>
-                                <div class="info-row"><span class="info-key">EMAIL</span>=<span class="info-val">"artemiifrid@gmail.com"</span></div>
-                                <div class="info-row"><span class="info-key">PHONE</span>=<span class="info-val">"+1 (437) 545-2728"</span></div>
-                                <div class="info-row"><span class="info-key">EDUCATION</span>=<span class="info-val">"Seneca Polytechnic, Computer Programming and Analysis (Sep 2024 - Dec 2026)"</span></div>
-                                <div class="info-row"><span class="info-key">CURRENT</span>=<span class="info-val">"Software Engineer at Wuzzals and Granularity"</span></div>
-                            </div>
-                            <div class="cv-download" style="margin-top: 16px;">
-                                <div class="terminal-line">
-                                    <span class="prompt">$</span>
-                                    <a href="Artemii_Fridriksen_Resume.pdf" class="cmd-link" target="_blank" rel="noopener noreferrer">wget Artemii_Fridriksen_Resume.pdf</a>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </section>
-
-            <!-- EXPERIENCE -->
-            <section id="experience" class="terminal-section">
-                <div class="container">
-                    <div class="terminal-window">
-                        <div class="terminal-titlebar">
-                            <div class="terminal-dots">
-                                <span class="dot dot-red"></span>
-                                <span class="dot dot-yellow"></span>
-                                <span class="dot dot-green"></span>
-                            </div>
-                            <span class="terminal-title">git log --oneline</span>
-                        </div>
-                        <div class="terminal-body">
-                            <div class="terminal-line">
-                                <span class="prompt">$</span>
-                                <span class="cmd-text">git log --oneline --all</span>
-                            </div>
-                            <div class="git-log-entries" id="experience-container">
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </section>
-
-            <!-- PROJECTS -->
-            <section id="projects" class="terminal-section">
-                <div class="container">
-                    <div class="terminal-window">
-                        <div class="terminal-titlebar">
-                            <div class="terminal-dots">
-                                <span class="dot dot-red"></span>
-                                <span class="dot dot-yellow"></span>
-                                <span class="dot dot-green"></span>
-                            </div>
-                            <span class="terminal-title">ls -la ~/projects/</span>
-                        </div>
-                        <div class="terminal-body">
-                            <div class="projects-cmd-line">
-                                <span class="prompt">$</span>
-                                <span class="cmd-text">ls -la ~/projects/</span>
-                                <div class="filter-flags">
-                                    <button class="filter-cmd active" data-filter="all">--all</button>
-                                    <button class="filter-cmd" data-filter="web">--web</button>
-                                    <button class="filter-cmd" data-filter="mobile">--mobile</button>
-                                    <button class="filter-cmd" data-filter="backend">--backend</button>
-                                </div>
-                            </div>
-                            <div class="projects-grid">
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </section>
-
-            <!-- SKILLS -->
-            <section id="skills" class="terminal-section">
-                <div class="container">
-                    <div class="terminal-window">
-                        <div class="terminal-titlebar">
-                            <div class="terminal-dots">
-                                <span class="dot dot-red"></span>
-                                <span class="dot dot-yellow"></span>
-                                <span class="dot dot-green"></span>
-                            </div>
-                            <span class="terminal-title">neofetch --skills</span>
-                        </div>
-                        <div class="terminal-body">
-                            <div class="terminal-line">
-                                <span class="prompt">$</span>
-                                <span class="cmd-text">neofetch --skills</span>
-                            </div>
-                            <div class="skills-container">
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </section>
-
-            <!-- CONTACT -->
-            <section id="contact" class="terminal-section">
-                <div class="container">
-                    <div class="terminal-window">
-                        <div class="terminal-titlebar">
-                            <div class="terminal-dots">
-                                <span class="dot dot-red"></span>
-                                <span class="dot dot-yellow"></span>
-                                <span class="dot dot-green"></span>
-                            </div>
-                            <span class="terminal-title">mail artemii@dev</span>
-                        </div>
-                        <div class="terminal-body">
-                            <div class="terminal-line">
-                                <span class="prompt">$</span>
-                                <span class="cmd-text">mail artemii@dev</span>
-                            </div>
-                            <div class="contact-terminal">
-                                <div class="contact-info-lines">
-                                    <div class="contact-row">
-                                        <i class="fas fa-envelope"></i>
-                                        <span class="info-key">EMAIL</span>:
-                                        <span class="info-val">artemiifrid@gmail.com</span>
-                                    </div>
-                                    <div class="contact-row">
-                                        <i class="fas fa-phone"></i>
-                                        <span class="info-key">PHONE</span>:
-                                        <span class="info-val">+1 (437) 545-2728</span>
-                                    </div>
-                                    <div class="contact-row">
-                                        <i class="fas fa-map-marker-alt"></i>
-                                        <span class="info-key">LOCATION</span>:
-                                        <span class="info-val">Toronto, Canada</span>
-                                    </div>
-                                    <div class="contact-row">
-                                        <i class="fab fa-linkedin"></i>
-                                        <span class="info-key">LINKEDIN</span>:
-                                        <a href="https://www.linkedin.com/in/artemii-fridriksen/" target="_blank" rel="noopener noreferrer">artemii-fridriksen</a>
-                                    </div>
-                                    <div class="contact-row">
-                                        <i class="fab fa-github"></i>
-                                        <span class="info-key">GITHUB</span>:
-                                        <a href="https://github.com/TemaDeveloper" target="_blank">TemaDeveloper</a>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </section>
-        </main>
-
-        <footer class="terminal-footer">
-            <div class="container">
-                <div class="footer-terminal-line">
-                    <span class="prompt">$</span>
-                    <span>echo "Developed with enthusiasm" && exit 0</span>
-                </div>
-                <div class="footer-links">
-                    <a href="https://github.com/TemaDeveloper" target="_blank">github</a>
-                    <span class="footer-pipe">|</span>
-                    <a href="https://www.linkedin.com/in/artemii-fridriksen/" target="_blank" rel="noopener noreferrer">linkedin</a>
-                    <span class="footer-pipe">|</span>
-                    <a href="https://www.instagram.com/artemiideveloper?igsh=MW1wZzNpbm5jd3NkNA%3D%3D&utm_source=qr" target="_blank">instagram</a>
-                </div>
-                <div class="footer-exit">Process completed. Exit code: 0</div>
-            </div>
-        </footer>
+  <section class="part band" id="landfield">
+    <header class="part-head">
+      <h3 class="part-line"><b>Landfield.</b> Live lessons, homework and progress for language tutors and companies.</h3>
+      <p class="facts"><span class="state">Current</span><span>Senior Software Engineer</span><span>April 2026 to today</span><span>Netherlands, remote</span><a class="link out" href="https://landfield.eu" target="_blank" rel="noopener">landfield.eu<svg class="i i-s" aria-hidden="true"><use href="#i-out"/></svg></a></p>
+    </header>
+    <div class="stage stage-wide"><a class="window" href="https://landfield.eu/" target="_blank" rel="noopener" aria-label="Open landfield.eu"><span class="window-top"><span>landfield.eu</span><svg class="i i-s" aria-hidden="true"><use href="#i-out"/></svg></span><span class="shot"><img src="assets/sites/landfield.webp" alt="The Landfield website" width="1200" height="2900" loading="lazy"></span></a><div class="phone" aria-hidden="true"><img src="assets/sites/landfield-phone.webp" alt="" width="520" height="1125" loading="lazy"></div></div>
+    <div class="bento">
+      <article class="card picture half cell"><canvas data-picture="voice" data-pitch="7" aria-hidden="true"></canvas><div class="text"><h4>It listens, and tells the tutor</h4><p>During a lesson, speech turns into text and AI points out one mistake at a time. Only the tutor sees it.</p></div></article>
+      <article class="card picture half cell"><canvas data-picture="road" data-pitch="7" aria-hidden="true"></canvas><div class="text"><h4>Twelve weeks, planned</h4><p>AI writes the starting assessment, the 12-week plan and the exercises. The app checks each exercise before it is used.</p></div></article>
+      <figure class="card picture wide cell">
+        <canvas id="hello" data-picture="greeting" data-pitch="7" role="img" aria-label="A greeting drawn in dots"></canvas>
+        <figcaption class="picture-foot"><span><b>43 languages.</b> <span class="quiet" id="language" aria-live="polite">English</span></span><button class="btn" type="button" id="speak"><svg class="i" aria-hidden="true"><use href="#i-speak"/></svg>Next language</button></figcaption>
+      </figure>
     </div>
+    <div class="columns">
+      <ul class="points"><li>Scores stay drafts until the tutor confirms them.</li><li>The learner’s name is replaced before lesson text goes to a model.</li><li>Insights reach a learner only after the tutor approves them.</li></ul>
+      <ul class="points"><li>Video lessons run on LiveKit, with tasks and messages that update for everyone.</li><li>Speaking practice is scored word by word, and sound by sound.</li><li>Bookings, homework, payments and progress are in one place.</li></ul>
+    </div>
+    <ul class="stack"><li>TypeScript</li><li>React</li><li>Express</li><li>PostgreSQL</li><li>Redis</li><li>LiveKit</li><li>Mistral</li><li>Claude</li><li>Deepgram</li><li>Azure Speech</li><li>Stripe</li></ul>
+  </section>
 
-    <script src="js/terminal.js" defer></script>
-    <script src="js/navigation.js" defer></script>
-    <script src="js/animation.js" defer></script>
-    <script src="js/experience.js" defer></script>
-    <script src="js/projects.js" defer></script>
-    <script src="js/skills.js" defer></script>
-    <script src="js/contact.js" defer></script>
-    <script src="js/main.js" defer></script>
+  <section class="part jobs-list" aria-label="Earlier jobs">
+    <article class="job" id="wuzzals">
+      <div class="job-text">
+        <canvas data-picture="sixSides" data-pitch="5" role="img" aria-label="A six-sided chart drawn in dots"></canvas>
+        <h3 class="part-line"><b>Wuzzals.</b> Teaches children to read, and measures how well each word is known.</h3>
+        <p class="facts"><span>Software Engineer</span><span>May to October 2026</span><a class="link out" href="https://wuzzals.com" target="_blank" rel="noopener">wuzzals.com<svg class="i i-s" aria-hidden="true"><use href="#i-out"/></svg></a><a class="link out" href="assets/papers/wuzzals-letter.pdf" data-paper="wuzzals-letter">Letter</a></p>
+        <ul class="points"><li>Built six measures of how well a learner knows a word, and the reports that show them.</li><li>Built the Python services behind writing and sentence activities.</li><li>Rehearsed a production database update on a copy of real data, which caught a problem before users could see it.</li></ul>
+        <ul class="stack"><li>Python</li><li>FastAPI</li><li>PostgreSQL</li><li>React</li></ul>
+        <blockquote class="quote"><p>“Artemii is very bright, capable and takes real ownership of his work.”</p><footer class="sub">Jeffrey W. Harrington, founder and CEO</footer></blockquote>
+      </div>
+      <div class="stage"><a class="window" href="https://wuzzals.com/" target="_blank" rel="noopener" aria-label="Open wuzzals.com"><span class="window-top"><span>wuzzals.com</span><svg class="i i-s" aria-hidden="true"><use href="#i-out"/></svg></span><span class="shot"><img src="assets/sites/wuzzals.webp" alt="The Wuzzals website" width="1200" height="2050" loading="lazy"></span></a><div class="phone" aria-hidden="true"><img src="assets/sites/wuzzals-phone.webp" alt="" width="520" height="1125" loading="lazy"></div></div>
+    </article>
+    <article class="job" id="ai-financial">
+      <div class="job-text">
+        <canvas data-picture="form" data-pitch="5" role="img" aria-label="A form drawn in dots"></canvas>
+        <h3 class="part-line"><b>AI Financial.</b> Investment loans and funds, sold across Canada.</h3>
+        <p class="facts"><span>Full-Stack Developer, co-op internship</span><span>September to December 2025</span><a class="link out" href="https://aifinancial.ca" target="_blank" rel="noopener">aifinancial.ca<svg class="i i-s" aria-hidden="true"><use href="#i-out"/></svg></a><a class="link out" href="assets/papers/ai-financial-letter.pdf" data-paper="ai-financial-letter">Letter</a><a class="link out" href="assets/papers/ai-financial-certificate.pdf" data-paper="ai-financial-certificate">Certificate</a></p>
+        <ul class="points"><li>Built the disclosure section end to end: the data model and API in Java, and the screens in React.</li><li>Split more than 5,000 lines of older Java into smaller classes.</li><li>Tested the services with JUnit and Mockito, and the interface with Vitest.</li></ul>
+        <ul class="stack"><li>Java</li><li>Spring Boot</li><li>React</li><li>TypeScript</li></ul>
+      </div>
+      <div class="stage"><a class="window" href="https://aifinancial.ca/" target="_blank" rel="noopener" aria-label="Open aifinancial.ca"><span class="window-top"><span>aifinancial.ca</span><svg class="i i-s" aria-hidden="true"><use href="#i-out"/></svg></span><span class="shot"><img src="assets/sites/aifinancial.webp" alt="The AI Financial website" width="1200" height="2600" loading="lazy"></span></a><div class="phone" aria-hidden="true"><img src="assets/sites/aifinancial-phone.webp" alt="" width="520" height="1125" loading="lazy"></div></div>
+    </article>
+    <article class="job" id="sparkeyes">
+      <div class="job-text">
+        <canvas data-picture="heart" data-pitch="5" role="img" aria-label="A heart drawn in dots"></canvas>
+        <h3 class="part-line"><b>SparkEyes.</b> A dating app where people meet by video.</h3>
+        <p class="facts"><span>Mobile Application Developer</span><span>January to October 2025</span><span>Warsaw, remote</span><a class="link out" href="https://spark-eyes.com" target="_blank" rel="noopener">spark-eyes.com<svg class="i i-s" aria-hidden="true"><use href="#i-out"/></svg></a></p>
+        <ul class="points"><li>Developed the app for iOS and Android with Flutter and BLoC.</li><li>Connected it to Spring Boot services, with sign-in and live data on Firebase and storage on the phone.</li></ul>
+        <ul class="stack"><li>Flutter</li><li>Firebase</li><li>Spring Boot</li></ul>
+      </div>
+      <div class="stage"><a class="window" href="https://spark-eyes.com/" target="_blank" rel="noopener" aria-label="Open spark-eyes.com"><span class="window-top"><span>spark-eyes.com</span><svg class="i i-s" aria-hidden="true"><use href="#i-out"/></svg></span><span class="shot"><img src="assets/sites/sparkeyes.webp" alt="The SparkEyes website" width="1200" height="1050" loading="lazy"></span></a><div class="phone" aria-hidden="true"><img src="assets/sites/sparkeyes-phone.webp" alt="" width="520" height="1125" loading="lazy"></div></div>
+    </article>
+    <article class="job" id="freelance">
+      <div class="job-text">
+        <canvas data-picture="house" data-pitch="5" role="img" aria-label="A house drawn in dots"></canvas>
+        <h3 class="part-line"><b>Freelance.</b> Mobile and web apps for clients on Fiverr.</h3>
+        <p class="facts"><span>February to December 2024</span><span>Remote</span><a class="link out" href="https://github.com/TemaDeveloper/portfolio_volodymyr_constructor_company" target="_blank" rel="noopener">Code<svg class="i i-s" aria-hidden="true"><use href="#i-out"/></svg></a></p>
+        <ul class="points"><li>Built a site where a construction company adds projects, and visitors filter them by year and country.</li><li>Made Android and Flutter apps, with services in Rust behind them.</li></ul>
+        <ul class="stack"><li>Flutter</li><li>Android</li><li>Rust</li><li>PostgreSQL</li></ul>
+      </div>
+      <div class="stage"><figure class="window"><span class="shot"><img src="assets/sites/construction.webp" alt="The construction company site, with a modern house on its first page" width="1200" height="707" loading="lazy"></span></figure></div>
+    </article>
+  </section>
+  </div>
+
+  <section class="part band" id="projects">
+    <h2 class="part-line"><b>Projects.</b> Made alone, with friends and for school.</h2>
+    <article class="job" id="lifora">
+      <div class="job-text">
+        <canvas data-picture="days" data-pitch="4" role="img" aria-label="Thirteen boxes drawn in dots, most of them ticked"></canvas>
+        <h3 class="part-line"><b>Lifora.</b> A free, open-source planner that builds what you ask for.</h3>
+        <p class="facts"><span>My project, 2026</span><a class="link out" href="https://lifora.space" target="_blank" rel="noopener">lifora.space<svg class="i i-s" aria-hidden="true"><use href="#i-out"/></svg></a><a class="link out" href="https://github.com/TemaDeveloper/personal_planner" target="_blank" rel="noopener">Code<svg class="i i-s" aria-hidden="true"><use href="#i-out"/></svg></a></p>
+        <ul class="points"><li>Generative UI: say what you want to track, and AI writes the fields, the formulas and the layout. The app checks them and draws the section.</li><li>It first looks for a template that means the same, with embeddings and vector search. A close match opens at once.</li><li>Starts with 13 sections, from habits to money.</li></ul>
+        <ul class="stack"><li>Generative UI</li><li>Next.js</li><li>MongoDB</li><li>OpenAI</li></ul>
+      </div>
+      <div class="stage"><a class="window" href="https://lifora.space/" target="_blank" rel="noopener" aria-label="Open lifora.space"><span class="window-top"><span>lifora.space</span><svg class="i i-s" aria-hidden="true"><use href="#i-out"/></svg></span><span class="shot"><img src="assets/sites/lifora.webp" alt="The Lifora website" width="1200" height="2675" loading="lazy"></span></a><div class="phone" aria-hidden="true"><img src="assets/sites/lifora-phone.webp" alt="" width="520" height="1125" loading="lazy"></div></div>
+    </article>
+    <div class="row-head">
+      <h3>More projects</h3>
+      <div class="paddles"><button class="round" type="button" aria-label="Previous projects" disabled><svg class="i" aria-hidden="true"><use href="#i-back"/></svg></button><button class="round" type="button" aria-label="More projects"><svg class="i" aria-hidden="true"><use href="#i-next"/></svg></button></div>
+    </div>
+    <ul class="gallery" tabindex="0" aria-label="More projects"><li><a class="card proj" href="https://github.com/kechprog/cxc" target="_blank" rel="noopener" data-spot><span class="proj-view"><img src="assets/sites/reflectif.webp" alt="" width="900" height="796" loading="lazy"></span><div class="proj-text"><h3>Reflectif</h3><p>Listens to a conversation and shows how it felt to each person. I built the first interview, and connected the coach to its memory. CXC 2026 hackathon.</p></div><div class="proj-foot"><span class="sub">Next.js, Gemini</span><svg class="i i-s" aria-hidden="true"><use href="#i-out"/></svg></div></a></li><li><a class="card proj" href="https://github.com/TemaDeveloper/seneca-hack" target="_blank" rel="noopener" data-spot><span class="proj-view"><canvas data-picture="city" data-pitch="6" aria-hidden="true"></canvas></span><div class="proj-text"><h3>EV charging</h3><p>Simulates electric cars across Toronto and picks where to put chargers. I built the optimizer and the grid load model. Seneca Hackathon 2026.</p></div><div class="proj-foot"><span class="sub">Python, PuLP</span><svg class="i i-s" aria-hidden="true"><use href="#i-out"/></svg></div></a></li><li><a class="card proj" href="https://github.com/TemaDeveloper/CV620-Project" target="_blank" rel="noopener" data-spot><span class="proj-view"><canvas data-picture="wheel" data-pitch="6" aria-hidden="true"></canvas></span><div class="proj-text"><h3>Self-driving car</h3><p>A small neural network that steers a car in a simulator by copying how we drove. I built the step that cleans the recordings. A Seneca team project.</p></div><div class="proj-foot"><span class="sub">Python, TensorFlow</span><svg class="i i-s" aria-hidden="true"><use href="#i-out"/></svg></div></a></li><li><a class="card proj" href="https://github.com/TemaDeveloper/library_proj" target="_blank" rel="noopener" data-spot><span class="proj-view"><canvas data-picture="donut" data-pitch="6" aria-hidden="true"></canvas></span><div class="proj-text"><h3>Donutly</h3><p>An open-source library where people share the books they have read. Made at Seneca.</p></div><div class="proj-foot"><span class="sub">TypeScript, Spring Boot</span><svg class="i i-s" aria-hidden="true"><use href="#i-out"/></svg></div></a></li><li><a class="card proj" href="https://github.com/TemaDeveloper/spectra" target="_blank" rel="noopener" data-spot><span class="proj-view"><img src="assets/sites/spectra.webp" alt="" width="900" height="521" loading="lazy"></span><div class="proj-text"><h3>Spectra</h3><p>A chat app for groups and pairs with end-to-end encryption.</p></div><div class="proj-foot"><span class="sub">Rust, WebSockets</span><svg class="i i-s" aria-hidden="true"><use href="#i-out"/></svg></div></a></li></ul>
+  </section>
+
+  <section class="part" id="letters">
+    <h2 class="part-line"><b>Letters and certificates.</b> From people I worked for, and courses I finished.</h2>
+    <ul class="papers"><li><a class="card paper" href="assets/papers/wuzzals-letter.pdf" data-paper="wuzzals-letter" data-spot><span class="tray"><img src="assets/papers/wuzzals-letter.webp" alt="" width="1100" height="1424" loading="lazy"></span><span class="paper-text"><b>Letter from Wuzzals</b><span class="sub">Jeffrey W. Harrington, founder and CEO</span><span class="sub">October 2026</span></span></a></li><li><a class="card paper" href="assets/papers/ai-financial-letter.pdf" data-paper="ai-financial-letter" data-spot><span class="tray"><img src="assets/papers/ai-financial-letter.webp" alt="" width="1100" height="1422" loading="lazy"></span><span class="paper-text"><b>Letter from AI Financial</b><span class="sub">Jay Lin, director</span><span class="sub">February 2026</span></span></a></li><li><a class="card paper" href="assets/papers/ai-financial-certificate.pdf" data-paper="ai-financial-certificate" data-spot><span class="tray"><img src="assets/papers/ai-financial-certificate.webp" alt="" width="1100" height="1423" loading="lazy"></span><span class="paper-text"><b>Certificate of work</b><span class="sub">AI Financial</span><span class="sub">September to December 2025</span></span></a></li><li><a class="card paper" href="assets/papers/samsung-certificate.webp" data-paper="samsung-certificate" data-spot><span class="tray"><img src="assets/papers/samsung-certificate.webp" alt="" width="835" height="1280" loading="lazy"></span><span class="paper-text"><b>Samsung IT School</b><span class="sub">Java and Android, with a final app of my own</span><span class="sub">June 2021</span></span></a></li><li><a class="card paper" href="assets/papers/flutter-certificate.pdf" data-paper="flutter-certificate" data-spot><span class="tray"><img src="assets/papers/flutter-certificate.webp" alt="" width="1100" height="850" loading="lazy"></span><span class="paper-text"><b>Flutter Essential Training</b><span class="sub">LinkedIn Learning</span><span class="sub">August 2025</span></span></a></li><li><a class="card paper" href="assets/papers/graphql-certificate.pdf" data-paper="graphql-certificate" data-spot><span class="tray"><img src="assets/papers/graphql-certificate.webp" alt="" width="1100" height="850" loading="lazy"></span><span class="paper-text"><b>Learning GraphQL</b><span class="sub">LinkedIn Learning</span><span class="sub">August 2025</span></span></a></li></ul>
+  </section>
+
+  <section class="part band" id="about">
+    <div class="about">
+      <img src="assets/artemii.webp" alt="Artemii in a scarf and a winter jacket, outdoors under a cloudy sky" width="900" height="886" loading="lazy">
+      <div>
+        <h2 class="part-line"><b>About.</b> I like the whole path of a feature.</h2>
+        <p class="lede" style="margin-top:var(--s-6)">The query, the service, the model, the screen and the release. When something is slow or wrong I measure it first, then fix the cause.</p>
+        <p class="lede">I started with Android apps in Java, moved through Flutter and Rust, and now write mostly TypeScript and Python. I study Computer Programming and Analysis at Seneca Polytechnic, until April 2027.</p>
+      </div>
+    </div>
+    <dl class="rows skills" id="skills"><div><dt>AI</dt><dd>Claude, OpenAI, Mistral and Gemini APIs, generative UI, embeddings, vector search, speech to text</dd></div><div><dt>Languages</dt><dd>TypeScript, JavaScript, Python, SQL, Java, Dart, Rust</dd></div><div><dt>Interfaces</dt><dd>React, Next.js, Tailwind CSS, TanStack Query, Flutter</dd></div><div><dt>Services</dt><dd>FastAPI, Node.js, Express, Spring Boot, REST, WebSockets</dd></div><div><dt>Data</dt><dd>PostgreSQL, Prisma, MongoDB, Redis, BullMQ, Databricks, PySpark</dd></div><div><dt>Cloud and tests</dt><dd>AWS, Azure, Docker, Vercel, GitHub Actions, Vitest, Playwright, Pytest</dd></div></dl>
+  </section>
+</main>
+
+<section class="contact" id="contact">
+  <h2>Write to me.</h2>
+  <a class="big" href="mailto:artemiifrid@gmail.com">artemiifrid@gmail.com</a>
+  <div class="actions">
+    <button class="btn" type="button" data-copy="artemiifrid@gmail.com"><span class="swap"><svg class="i" aria-hidden="true"><use href="#i-copy"/></svg><svg class="i tick" aria-hidden="true"><use href="#i-tick"/></svg></span><span class="words"><span>Copy email</span><span aria-hidden="true">Copied</span></span></button>
+    <span class="socials"><a class="round" href="https://github.com/TemaDeveloper" target="_blank" rel="noopener" aria-label="GitHub" title="GitHub"><svg class="i" aria-hidden="true"><use href="#i-github"/></svg></a><a class="round" href="https://www.linkedin.com/in/artemii-fridriksen/" target="_blank" rel="noopener" aria-label="LinkedIn" title="LinkedIn"><svg class="i" aria-hidden="true"><use href="#i-linkedin"/></svg></a></span>
+  </div>
+  <footer><span>Artemii Fridriksen, Toronto</span><a class="link" href="#top">Back to the top</a></footer>
+</section>
+
+<dialog class="panel float" id="paper" aria-labelledby="paper-title">
+  <div class="panel-head"><span class="grab"></span><h2 id="paper-title">Resume</h2><a class="btn" href="Artemii_Fridriksen_Resume.pdf" download><svg class="i" aria-hidden="true"><use href="#i-load"/></svg>Download</a><button class="round" type="button" data-close aria-label="Close"><svg class="i" aria-hidden="true"><use href="#i-close"/></svg></button></div>
+  <div class="panel-body"><img alt="" width="1275" height="1650"></div>
+</dialog>
+
+<script type="module" src="js/main.js"></script>
 </body>
 </html>
